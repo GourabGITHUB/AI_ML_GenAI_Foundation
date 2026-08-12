@@ -1,20 +1,22 @@
 <div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
+<h1>AI, ML & GenAI Foundations</h1>
 </div>
 
-# Run and deploy your AI Studio app
+A structured learning repository covering core concepts, practical implementations, and essential resources in **Artificial Intelligence**, **Machine Learning**, and **Generative AI**.
 
-This contains everything you need to run your app locally.
+## 📌 Topics Covered
 
-View your app in AI Studio: https://ai.studio/apps/aa918593-f604-4ac7-bd7b-9099790eeba7
+* **Machine Learning Fundamentals:** Supervised & Unsupervised Learning, Regression, Classification, Model Evaluation.
+* **Deep Learning:** Neural Networks, Optimization Algorithms, Architectures (CNNs, RNNs).
+* **Generative AI & LLMs:** Transformer Architectures, Prompt Engineering, Fine-Tuning, RAG (Retrieval-Augmented Generation).
+* **Hands-on Implementations:** Python notebooks, code walkthroughs, and practical examples.
 
-## Run Locally
+## 🚀 Getting Started
 
-**Prerequisites:**  Node.js
+1. **Visit the Documentation Site:**  
+   [https://gourabgithub.github.io/AI_ML_GenAI_Foundation/](https://gourabgithub.github.io/AI_ML_GenAI_Foundation/)
 
-
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+2. **Clone the Repository:**
+   ```bash
+   git clone https://github.com/GourabGITHUB/AI_ML_GenAI_Foundation.git
+   cd AI_ML_GenAI_Foundation
