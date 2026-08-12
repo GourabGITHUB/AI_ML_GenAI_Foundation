@@ -1,0 +1,6 @@
+{
+  "name": "AI / ML / GenAI Foundations Reader",
+  "description": "A premium, distraction-free digital book and research reader for AI / ML / Deep Learning / GenAI Foundations with full-text search, interactive annotations, document outline, and reading modes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
